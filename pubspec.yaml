@@ -1,0 +1,43 @@
+name: smart_orchid
+description: "A new Flutter project."
+publish_to: 'none' # Prevents accidental publishing to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  http: 1.4.0
+  flutter:
+    sdk: flutter
+  intl: ^0.18.0
+  fl_chart: ^0.64.0
+  #icon apk
+  flutter_launcher_icons: "^0.14.3"
+  rename: ^3.1.0
+  # Firebase dependencies
+  firebase_core: ^2.30.0
+  firebase_database: ^10.4.0
+  flutter_switch: ^0.3.2
+  # UI & Animations
+  cupertino_icons: ^1.0.6
+  flutter_animate: ^4.2.0      # Untuk animasi efek gerak/berdenyut
+  lottie: ^3.1.0               # Untuk animasi Lottie (misalnya awan hujan bergerak, alarm, dll)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+#logo apk
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/icon_apk.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  # Tambahkan folder asset jika nanti Anda menggunakan animasi JSON atau gambar
+  assets:
